@@ -17,8 +17,8 @@ public/css/demo.css
 public/css/tailwind.css.template
 /demo/
 demo.rb
-package.json
-package-lock.json
+#package.json
+#package-lock.json
 .ruby-version
 README.md
 .gitkeep
